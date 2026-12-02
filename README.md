@@ -128,6 +128,8 @@ A curated list of the **best open-source AI models, frameworks, agents, vector d
 
 ---
 
+
+- **[Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor)** — Structured whiteboard drawing instructions, recorded lesson playback, and model-comparison benchmarks; new lessons require API keys.
 ## ⭐ Contribute
 Found something great?  
 Submit a PR — this repo stays updated **weekly**.
