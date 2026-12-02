@@ -128,6 +128,8 @@ A curated list of the **best open-source AI models, frameworks, agents, vector d
 
 ---
 
+
+- **[ViralForge](https://github.com/fendouai/ViralForge)** — Local short-video structure analysis and editable VFML project exports through CLI and MCP.
 ## ⭐ Contribute
 Found something great?  
 Submit a PR — this repo stays updated **weekly**.
