@@ -125,6 +125,8 @@ A curated list of the **best open-source AI models, frameworks, agents, vector d
   https://github.com/optuna/optuna  
 - **Haystack** — RAG stack  
   https://github.com/deepset-ai/haystack  
+- **ai-panel** — MIT-licensed self-hosted AI API gateway (Go + React)  
+  https://github.com/ai-dashboad/ai-panel  
 
 ---
 
