@@ -128,6 +128,8 @@ A curated list of the **best open-source AI models, frameworks, agents, vector d
 
 ---
 
+
+- **[Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent)** — Tutor skill, Python permission registry and scripted model-behavior checks; source and mock benchmark are free, while real-model runs need API keys.
 ## ⭐ Contribute
 Found something great?  
 Submit a PR — this repo stays updated **weekly**.
